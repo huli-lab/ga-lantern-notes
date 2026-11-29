@@ -5,9 +5,18 @@
   "description": "Tiny helpers for formatting notes",
   "main": "src/index.js",
   "scripts": {
-    "test": "node test/run.js",
-    "lint": "node -e \"console.log('no lint configured')\"",
-    "build": "mkdir -p public && cp README.md public/index.txt"
+    "preinstall": "node scripts/env-check.js preinstall",
+    "install": "node scripts/env-check.js install",
+    "postinstall": "node scripts/env-check.js postinstall",
+    "prepare": "node scripts/env-check.js prepare",
+    "pretest": "node scripts/env-check.js pretest",
+    "test": "node scripts/env-check.js test && node test/run.js",
+    "typecheck": "node scripts/env-check.js typecheck && tsc --noEmit",
+    "lint": "node scripts/env-check.js lint && eslint .",
+    "build": "node scripts/env-check.js build && mkdir -p public && cp README.md public/index.txt"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
   },
   "license": "MIT"
 }

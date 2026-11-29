@@ -7,3 +7,4 @@ assert.strictEqual(slugify('  A -- B  '), 'a-b');
 assert.strictEqual(wordCount(''), 0);
 assert.strictEqual(wordCount('one two  three'), 3);
 console.log('all tests passed');
+require('./titles.test.js');
