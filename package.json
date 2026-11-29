@@ -1,0 +1,13 @@
+{
+  "name": "lantern-notes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tiny helpers for formatting notes",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/run.js",
+    "lint": "node -e \"console.log('no lint configured')\"",
+    "build": "mkdir -p public && cp README.md public/index.txt"
+  },
+  "license": "MIT"
+}
